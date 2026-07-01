@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "genericName": "Metformin",
+    "brandName": "Glucophage",
+    "category": "Antidiabetic",
+    "description": "Used to manage type 2 diabetes and improve insulin sensitivity.",
+    "warnings": ["Avoid alcohol", "Monitor renal function"],
+    "interactions": ["Lisinopril", "Atorvastatin"]
+  },
+  {
+    "id": 2,
+    "genericName": "Lisinopril",
+    "brandName": "Zestril",
+    "category": "ACE Inhibitor",
+    "description": "Common medication for hypertension and heart failure.",
+    "warnings": ["May cause dizziness", "Avoid in pregnancy"],
+    "interactions": ["Metformin", "Aspirin"]
+  },
+  {
+    "id": 3,
+    "genericName": "Aspirin",
+    "brandName": "Bayer",
+    "category": "Analgesic",
+    "description": "Used for pain relief and antiplatelet therapy.",
+    "warnings": ["Risk of gastric ulcer", "Avoid in children"],
+    "interactions": ["Lisinopril", "Warfarin"]
+  }
+]

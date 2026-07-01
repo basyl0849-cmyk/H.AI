@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "drugs": ["Metformin", "Lisinopril"],
+    "severity": "Moderate",
+    "clinicalEffect": "Possible increased risk of hypoglycemia and dizziness.",
+    "recommendation": "Monitor blood glucose and blood pressure closely.",
+    "warning": "Avoid sudden position changes.",
+    "overallRisk": "Medium"
+  },
+  {
+    "id": 2,
+    "drugs": ["Aspirin", "Lisinopril"],
+    "severity": "High",
+    "clinicalEffect": "May reduce the antihypertensive effect and increase renal risk.",
+    "recommendation": "Consult a clinician before combining.",
+    "warning": "Monitor kidney function.",
+    "overallRisk": "High"
+  }
+]

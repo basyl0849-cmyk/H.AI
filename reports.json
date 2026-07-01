@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "patientName": "Maya Rahman",
+    "riskLevel": "Medium",
+    "summary": "Medication review completed with moderate interaction risk.",
+    "medications": ["Metformin", "Lisinopril"],
+    "warnings": ["Monitor glucose", "Watch blood pressure"],
+    "recommendations": ["Increase hydration", "Review dosage"]
+  }
+]

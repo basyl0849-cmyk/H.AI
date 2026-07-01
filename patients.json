@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "fullName": "Maya Rahman",
+    "age": 34,
+    "gender": "Female",
+    "pregnant": false,
+    "breastfeeding": false,
+    "height": 165,
+    "weight": 62,
+    "conditions": ["Diabetes", "Hypertension"],
+    "allergies": ["Penicillin"],
+    "medications": ["Metformin", "Lisinopril"],
+    "notes": "Follow-up in 2 weeks"
+  },
+  {
+    "id": 2,
+    "fullName": "Omar Haddad",
+    "age": 49,
+    "gender": "Male",
+    "height": 178,
+    "weight": 84,
+    "conditions": ["Heart Disease"],
+    "allergies": ["Sulfa"],
+    "medications": ["Aspirin", "Atorvastatin"],
+    "notes": "Monitor blood pressure"
+  }
+]
